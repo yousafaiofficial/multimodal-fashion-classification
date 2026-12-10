@@ -1,0 +1,562 @@
+{
+  "config": {
+    "QUICK": false,
+    "SEEDS": [
+      42,
+      43,
+      44
+    ],
+    "EPOCHS": 40,
+    "PATIENCE_ES": 7,
+    "PATIENCE_LR": 3,
+    "BATCH": 64,
+    "LABEL_SMOOTHING": 0.05,
+    "AUX_WEIGHT": 0.3,
+    "P_DROP_IMG": 0.2,
+    "P_DROP_TXT": 0.3,
+    "P_CUE_MASK": 0.5,
+    "P_TOKEN_DROP": 0.1,
+    "CUE_MIN_COUNT": 20,
+    "CUE_PURITY": 0.95,
+    "IMG_SIZE": 64,
+    "MAX_LEN": 16,
+    "VOCAB": 8000,
+    "CAP_TRAIN_PER_CLS": 2500,
+    "CAP_EXT_PER_CLS": 1000,
+    "EXT_CAL_FRAC": 0.2,
+    "RUN_AUG_ABLATION": true,
+    "DATA_SEED": 42
+  },
+  "main_table": [
+    {
+      "label": "Majority class",
+      "In-domain acc": "0.1503 \u00b1 0.0155",
+      "In-domain macro-F1": "0.0261 \u00b1 0.0023",
+      "External acc": "0.1057 \u00b1 0.0000",
+      "External macro-F1": "0.0191 \u00b1 0.0000",
+      "Drop in acc (pts)": "4.5"
+    },
+    {
+      "label": "TF-IDF + LogReg (text)",
+      "In-domain acc": "0.9947 \u00b1 0.0019",
+      "In-domain macro-F1": "0.9935 \u00b1 0.0017",
+      "External acc": "0.8840 \u00b1 0.0032",
+      "External macro-F1": "0.8924 \u00b1 0.0028",
+      "Drop in acc (pts)": "11.1"
+    },
+    {
+      "label": "A: Image CNN",
+      "In-domain acc": "0.9605 \u00b1 0.0121",
+      "In-domain macro-F1": "0.9359 \u00b1 0.0172",
+      "External acc": "0.3920 \u00b1 0.0178",
+      "External macro-F1": "0.3249 \u00b1 0.0224",
+      "Drop in acc (pts)": "56.9"
+    },
+    {
+      "label": "B: Text BiLSTM",
+      "In-domain acc": "0.9919 \u00b1 0.0016",
+      "In-domain macro-F1": "0.9865 \u00b1 0.0036",
+      "External acc": "0.8061 \u00b1 0.0163",
+      "External macro-F1": "0.8067 \u00b1 0.0169",
+      "Drop in acc (pts)": "18.6"
+    },
+    {
+      "label": "C: Fusion (image+text)",
+      "In-domain acc": "0.9934 \u00b1 0.0009",
+      "In-domain macro-F1": "0.9895 \u00b1 0.0022",
+      "External acc": "0.6200 \u00b1 0.0467",
+      "External macro-F1": "0.6114 \u00b1 0.0416",
+      "Drop in acc (pts)": "37.3"
+    }
+  ],
+  "ablation_table": [
+    {
+      "label": "A: Image CNN",
+      "In-domain acc": "0.9605 \u00b1 0.0121",
+      "External acc": "0.3920 \u00b1 0.0178",
+      "External macro-F1": "0.3249 \u00b1 0.0224"
+    },
+    {
+      "label": "B: Text BiLSTM",
+      "In-domain acc": "0.9919 \u00b1 0.0016",
+      "External acc": "0.8061 \u00b1 0.0163",
+      "External macro-F1": "0.8067 \u00b1 0.0169"
+    },
+    {
+      "label": "B: Text BiLSTM, cue words masked",
+      "In-domain acc": "0.7250 \u00b1 0.0228",
+      "External acc": "0.3608 \u00b1 0.0140",
+      "External macro-F1": "0.3537 \u00b1 0.0103"
+    },
+    {
+      "label": "C: Fusion (image+text)",
+      "In-domain acc": "0.9934 \u00b1 0.0009",
+      "External acc": "0.6200 \u00b1 0.0467",
+      "External macro-F1": "0.6114 \u00b1 0.0416"
+    },
+    {
+      "label": "C: Fusion, text hidden (image only)",
+      "In-domain acc": "0.8899 \u00b1 0.0187",
+      "External acc": "0.2957 \u00b1 0.0330",
+      "External macro-F1": "0.2208 \u00b1 0.0353"
+    },
+    {
+      "label": "C: Fusion, image hidden (text only)",
+      "In-domain acc": "0.9907 \u00b1 0.0011",
+      "External acc": "0.7787 \u00b1 0.0038",
+      "External macro-F1": "0.7784 \u00b1 0.0067"
+    },
+    {
+      "label": "C: Fusion, cue words masked",
+      "In-domain acc": "0.9550 \u00b1 0.0092",
+      "External acc": "0.3948 \u00b1 0.0365",
+      "External macro-F1": "0.3439 \u00b1 0.0363"
+    },
+    {
+      "label": "TF-IDF + LogReg (text)",
+      "In-domain acc": "0.9947 \u00b1 0.0019",
+      "External acc": "0.8840 \u00b1 0.0032",
+      "External macro-F1": "0.8924 \u00b1 0.0028"
+    },
+    {
+      "label": "TF-IDF + LogReg, cue words masked",
+      "In-domain acc": "0.5749 \u00b1 0.0173",
+      "External acc": "0.3133 \u00b1 0.0061",
+      "External macro-F1": "0.2454 \u00b1 0.0056"
+    }
+  ],
+  "significance": [
+    {
+      "comparison (external ext_test)": "Fusion vs text-only (normal titles)",
+      "mean diff (pts)": -18.61,
+      "per-seed diffs (pts)": "-18.99, -15.04, -21.80",
+      "seeds won": "0/3",
+      "95% CI (pts)": "[-19.50, -17.72]",
+      "verdict": "contradicted",
+      "in-domain diff (pts, per seed)": "+0.08, +0.33, +0.04"
+    },
+    {
+      "comparison (external ext_test)": "Fusion vs text-only (cue words masked)",
+      "mean diff (pts)": 3.4,
+      "per-seed diffs (pts)": "+4.07, +5.85, +0.28",
+      "seeds won": "3/3",
+      "95% CI (pts)": "[+2.38, +4.46]",
+      "verdict": "supported",
+      "in-domain diff (pts, per seed)": "+22.08, +21.19, +25.73"
+    },
+    {
+      "comparison (external ext_test)": "Image contribution inside fusion",
+      "mean diff (pts)": -15.87,
+      "per-seed diffs (pts)": "-15.19, -11.94, -20.47",
+      "seeds won": "0/3",
+      "95% CI (pts)": "[-16.72, -15.02]",
+      "verdict": "contradicted",
+      "in-domain diff (pts, per seed)": "+0.45, +0.16, +0.18"
+    },
+    {
+      "comparison (external ext_test)": "Fusion vs image-only CNN",
+      "mean diff (pts)": 22.8,
+      "per-seed diffs (pts)": "+25.71, +25.91, +16.79",
+      "seeds won": "3/3",
+      "95% CI (pts)": "[+21.87, +23.72]",
+      "verdict": "supported",
+      "in-domain diff (pts, per seed)": "+4.74, +2.86, +2.26"
+    }
+  ],
+  "calibration": [
+    {
+      "split": "In-domain test",
+      "temperature": "raw (T=1)",
+      "label": "A: Image CNN",
+      "accuracy": "0.9605 \u00b1 0.0121",
+      "mean confidence": "0.9329 \u00b1 0.0125",
+      "ECE": "0.0296 \u00b1 0.0019",
+      "NLL": "0.1488 \u00b1 0.0343",
+      "share conf>=0.9": "0.8398 \u00b1 0.0342",
+      "error rate if conf>=0.9": "0.0050 \u00b1 0.0016"
+    },
+    {
+      "split": "In-domain test",
+      "temperature": "raw (T=1)",
+      "label": "B: Text BiLSTM",
+      "accuracy": "0.9919 \u00b1 0.0016",
+      "mean confidence": "0.9669 \u00b1 0.0010",
+      "ECE": "0.0281 \u00b1 0.0018",
+      "NLL": "0.0537 \u00b1 0.0017",
+      "share conf>=0.9": "0.9651 \u00b1 0.0092",
+      "error rate if conf>=0.9": "0.0020 \u00b1 0.0009"
+    },
+    {
+      "split": "In-domain test",
+      "temperature": "raw (T=1)",
+      "label": "C: Fusion (image+text)",
+      "accuracy": "0.9934 \u00b1 0.0009",
+      "mean confidence": "0.9800 \u00b1 0.0051",
+      "ECE": "0.0149 \u00b1 0.0059",
+      "NLL": "0.0330 \u00b1 0.0060",
+      "share conf>=0.9": "0.9626 \u00b1 0.0144",
+      "error rate if conf>=0.9": "0.0007 \u00b1 0.0002"
+    },
+    {
+      "split": "In-domain test",
+      "temperature": "T_in (in-domain val)",
+      "label": "A: Image CNN",
+      "accuracy": "0.9605 \u00b1 0.0121",
+      "mean confidence": "0.9636 \u00b1 0.0092",
+      "ECE": "0.0095 \u00b1 0.0028",
+      "NLL": "0.1331 \u00b1 0.0365",
+      "share conf>=0.9": "0.9099 \u00b1 0.0253",
+      "error rate if conf>=0.9": "0.0098 \u00b1 0.0030"
+    },
+    {
+      "split": "In-domain test",
+      "temperature": "T_in (in-domain val)",
+      "label": "B: Text BiLSTM",
+      "accuracy": "0.9919 \u00b1 0.0016",
+      "mean confidence": "0.9940 \u00b1 0.0016",
+      "ECE": "0.0044 \u00b1 0.0015",
+      "NLL": "0.0347 \u00b1 0.0011",
+      "share conf>=0.9": "0.9865 \u00b1 0.0029",
+      "error rate if conf>=0.9": "0.0028 \u00b1 0.0010"
+    },
+    {
+      "split": "In-domain test",
+      "temperature": "T_in (in-domain val)",
+      "label": "C: Fusion (image+text)",
+      "accuracy": "0.9934 \u00b1 0.0009",
+      "mean confidence": "0.9943 \u00b1 0.0012",
+      "ECE": "0.0042 \u00b1 0.0012",
+      "NLL": "0.0233 \u00b1 0.0034",
+      "share conf>=0.9": "0.9851 \u00b1 0.0009",
+      "error rate if conf>=0.9": "0.0019 \u00b1 0.0005"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "raw (T=1)",
+      "label": "A: Image CNN",
+      "accuracy": "0.3920 \u00b1 0.0178",
+      "mean confidence": "0.7060 \u00b1 0.0048",
+      "ECE": "0.3142 \u00b1 0.0195",
+      "NLL": "2.2505 \u00b1 0.0662",
+      "share conf>=0.9": "0.2911 \u00b1 0.0092",
+      "error rate if conf>=0.9": "0.3007 \u00b1 0.0313"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "raw (T=1)",
+      "label": "B: Text BiLSTM",
+      "accuracy": "0.8061 \u00b1 0.0163",
+      "mean confidence": "0.8111 \u00b1 0.0237",
+      "ECE": "0.0416 \u00b1 0.0059",
+      "NLL": "0.6938 \u00b1 0.0393",
+      "share conf>=0.9": "0.5491 \u00b1 0.0567",
+      "error rate if conf>=0.9": "0.0210 \u00b1 0.0025"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "raw (T=1)",
+      "label": "C: Fusion (image+text)",
+      "accuracy": "0.6200 \u00b1 0.0467",
+      "mean confidence": "0.7342 \u00b1 0.0191",
+      "ECE": "0.1148 \u00b1 0.0488",
+      "NLL": "1.2286 \u00b1 0.1454",
+      "share conf>=0.9": "0.3499 \u00b1 0.0346",
+      "error rate if conf>=0.9": "0.1265 \u00b1 0.0507"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "T_in (in-domain val)",
+      "label": "A: Image CNN",
+      "accuracy": "0.3920 \u00b1 0.0178",
+      "mean confidence": "0.7808 \u00b1 0.0080",
+      "ECE": "0.3889 \u00b1 0.0235",
+      "NLL": "2.6990 \u00b1 0.1368",
+      "share conf>=0.9": "0.4315 \u00b1 0.0188",
+      "error rate if conf>=0.9": "0.4063 \u00b1 0.0331"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "T_in (in-domain val)",
+      "label": "B: Text BiLSTM",
+      "accuracy": "0.8061 \u00b1 0.0163",
+      "mean confidence": "0.9040 \u00b1 0.0206",
+      "ECE": "0.0978 \u00b1 0.0180",
+      "NLL": "0.8167 \u00b1 0.0730",
+      "share conf>=0.9": "0.7549 \u00b1 0.0473",
+      "error rate if conf>=0.9": "0.0649 \u00b1 0.0142"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "T_in (in-domain val)",
+      "label": "C: Fusion (image+text)",
+      "accuracy": "0.6200 \u00b1 0.0467",
+      "mean confidence": "0.8382 \u00b1 0.0181",
+      "ECE": "0.2185 \u00b1 0.0623",
+      "NLL": "1.5703 \u00b1 0.3323",
+      "share conf>=0.9": "0.5614 \u00b1 0.0375",
+      "error rate if conf>=0.9": "0.2253 \u00b1 0.0653"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "T_ext (ext_cal)",
+      "label": "A: Image CNN",
+      "accuracy": "0.3920 \u00b1 0.0178",
+      "mean confidence": "0.3986 \u00b1 0.0050",
+      "ECE": "0.0573 \u00b1 0.0046",
+      "NLL": "1.8074 \u00b1 0.0201",
+      "share conf>=0.9": "0.0006 \u00b1 0.0004",
+      "error rate if conf>=0.9": "0.3056 \u00b1 0.0481"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "T_ext (ext_cal)",
+      "label": "B: Text BiLSTM",
+      "accuracy": "0.8061 \u00b1 0.0163",
+      "mean confidence": "0.8091 \u00b1 0.0170",
+      "ECE": "0.0394 \u00b1 0.0082",
+      "NLL": "0.6931 \u00b1 0.0399",
+      "share conf>=0.9": "0.5434 \u00b1 0.0397",
+      "error rate if conf>=0.9": "0.0207 \u00b1 0.0003"
+    },
+    {
+      "split": "External ext_test",
+      "temperature": "T_ext (ext_cal)",
+      "label": "C: Fusion (image+text)",
+      "accuracy": "0.6200 \u00b1 0.0467",
+      "mean confidence": "0.6315 \u00b1 0.0373",
+      "ECE": "0.0454 \u00b1 0.0093",
+      "NLL": "1.1659 \u00b1 0.0979",
+      "share conf>=0.9": "0.2132 \u00b1 0.0431",
+      "error rate if conf>=0.9": "0.0431 \u00b1 0.0135"
+    }
+  ],
+  "temperatures": {
+    "42": {
+      "T_in": {
+        "A": 0.7483809162124988,
+        "B": 0.6184387183246952,
+        "C": 0.5728445951201402,
+        "Ageo": 0.7193745021199146
+      },
+      "T_ext": {
+        "A": 2.3567357115458223,
+        "B": 1.0505173890486297,
+        "C": 1.2585071240351844,
+        "Ageo": 2.220934576445906
+      }
+    },
+    "43": {
+      "T_in": {
+        "A": 0.7657226978509292,
+        "B": 0.6801408069257343,
+        "C": 0.7633596148012961,
+        "Ageo": 0.7550936027071685
+      },
+      "T_ext": {
+        "A": 2.2976274589065064,
+        "B": 0.960785075929185,
+        "C": 1.289893705863266,
+        "Ageo": 2.5677866664279505
+      }
+    },
+    "44": {
+      "T_in": {
+        "A": 0.7837357442948292,
+        "B": 0.6127630622583288,
+        "C": 0.6047568244915748,
+        "Ageo": 0.7202033708374339
+      },
+      "T_ext": {
+        "A": 2.216836285519354,
+        "B": 1.0086259913132745,
+        "C": 1.5803004884477274,
+        "Ageo": 2.3914282013977526
+      }
+    }
+  },
+  "training_diagnostics": [
+    {
+      "seed": 42,
+      "model": "A",
+      "epochs_run": 40,
+      "best_epoch": 37,
+      "hit_cap": false,
+      "tr_acc": 0.971,
+      "va_acc": 0.9637610186092067,
+      "tr_nll": 0.1044279764441998,
+      "va_nll": 0.15274471848616694,
+      "acc_gap": 0.007238981390793264,
+      "verdict": "OK"
+    },
+    {
+      "seed": 42,
+      "model": "B",
+      "epochs_run": 24,
+      "best_epoch": 17,
+      "hit_cap": false,
+      "tr_acc": 1.0,
+      "va_acc": 0.9960822722820764,
+      "tr_nll": 0.026450856331913145,
+      "va_nll": 0.046590663381061694,
+      "acc_gap": 0.003917727717923647,
+      "verdict": "OK"
+    },
+    {
+      "seed": 42,
+      "model": "C",
+      "epochs_run": 19,
+      "best_epoch": 12,
+      "hit_cap": false,
+      "tr_acc": 0.9995,
+      "va_acc": 0.9946131243878551,
+      "tr_nll": 0.01896426560899497,
+      "va_nll": 0.029305585410472592,
+      "acc_gap": 0.004886875612144959,
+      "verdict": "OK"
+    },
+    {
+      "seed": 42,
+      "model": "Ageo",
+      "epochs_run": 40,
+      "best_epoch": 39,
+      "hit_cap": false,
+      "tr_acc": 0.9825,
+      "va_acc": 0.9691478942213516,
+      "tr_nll": 0.0864053050708889,
+      "va_nll": 0.14124417674689402,
+      "acc_gap": 0.013352105778648427,
+      "verdict": "OK"
+    },
+    {
+      "seed": 43,
+      "model": "A",
+      "epochs_run": 40,
+      "best_epoch": 39,
+      "hit_cap": false,
+      "tr_acc": 0.987,
+      "va_acc": 0.9632792485055508,
+      "tr_nll": 0.07392520463905498,
+      "va_nll": 0.13939272288328053,
+      "acc_gap": 0.023720751494449188,
+      "verdict": "OK"
+    },
+    {
+      "seed": 43,
+      "model": "B",
+      "epochs_run": 19,
+      "best_epoch": 12,
+      "hit_cap": false,
+      "tr_acc": 1.0,
+      "va_acc": 0.9927412467976089,
+      "tr_nll": 0.02233393741537503,
+      "va_nll": 0.04797206540192959,
+      "acc_gap": 0.0072587532023911105,
+      "verdict": "OK"
+    },
+    {
+      "seed": 43,
+      "model": "C",
+      "epochs_run": 16,
+      "best_epoch": 9,
+      "hit_cap": false,
+      "tr_acc": 0.9985,
+      "va_acc": 0.9931682322801024,
+      "tr_nll": 0.012639632784915143,
+      "va_nll": 0.031163968703155794,
+      "acc_gap": 0.005331767719897629,
+      "verdict": "OK"
+    },
+    {
+      "seed": 43,
+      "model": "Ageo",
+      "epochs_run": 34,
+      "best_epoch": 27,
+      "hit_cap": false,
+      "tr_acc": 0.982,
+      "va_acc": 0.9534585824081981,
+      "tr_nll": 0.08968871565066185,
+      "va_nll": 0.1603022113823182,
+      "acc_gap": 0.028541417591801843,
+      "verdict": "OK"
+    },
+    {
+      "seed": 44,
+      "model": "A",
+      "epochs_run": 40,
+      "best_epoch": 39,
+      "hit_cap": false,
+      "tr_acc": 0.978,
+      "va_acc": 0.9643705463182898,
+      "tr_nll": 0.0948740904297924,
+      "va_nll": 0.13422876131395087,
+      "acc_gap": 0.013629453681710202,
+      "verdict": "OK"
+    },
+    {
+      "seed": 44,
+      "model": "B",
+      "epochs_run": 15,
+      "best_epoch": 8,
+      "hit_cap": false,
+      "tr_acc": 0.998,
+      "va_acc": 0.9944576405384006,
+      "tr_nll": 0.027993086824498827,
+      "va_nll": 0.04324121646084182,
+      "acc_gap": 0.0035423594615994203,
+      "verdict": "OK"
+    },
+    {
+      "seed": 44,
+      "model": "C",
+      "epochs_run": 13,
+      "best_epoch": 6,
+      "hit_cap": false,
+      "tr_acc": 0.9965,
+      "va_acc": 0.9936658749010293,
+      "tr_nll": 0.022042871465262855,
+      "va_nll": 0.02914281923923748,
+      "acc_gap": 0.002834125098970741,
+      "verdict": "OK"
+    },
+    {
+      "seed": 44,
+      "model": "Ageo",
+      "epochs_run": 40,
+      "best_epoch": 36,
+      "hit_cap": false,
+      "tr_acc": 0.979,
+      "va_acc": 0.9631828978622328,
+      "tr_nll": 0.09985825223520578,
+      "va_nll": 0.14021516218317304,
+      "acc_gap": 0.015817102137767214,
+      "verdict": "OK"
+    }
+  ],
+  "reload_max_abs_diff": {
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0
+  },
+  "aug_ablation": {
+    "diff_f1": 0.002697859179724519,
+    "per_seed": [
+      -0.03181611421711089,
+      0.01944252979586869,
+      0.02046716196041576
+    ],
+    "wins": 0,
+    "n": 3,
+    "reading": "inconclusive (the effect differs in size or sign across seeds)."
+  },
+  "findings": [
+    "1. Fit quality. 12/12 training runs pass all automatic checks (best epoch below the cap, clean train accuracy >= 0.90, train-validation accuracy gap <= 5 pts).",
+    "2. Domain shift (accuracy, in-domain -> external, mean over seeds): image 0.961 -> 0.392 (-56.9 pts); text 0.992 -> 0.806 (-18.6 pts); fusion 0.993 -> 0.620 (-37.3 pts). Majority-class floor on external data: 0.106; TF-IDF+LogReg: 0.884.",
+    "3. Fusion vs text-only on external data. Normal titles: -18.61 pts (95% CI [-19.50, -17.72], better in 0/3 seeds) -> contradicted. Class-revealing words masked: +3.40 pts (95% CI [+2.38, +4.46], better in 3/3 seeds) -> supported.",
+    "4. Image contribution. Fusion minus its own text-only mode: -15.87 pts (95% CI [-16.72, -15.02], better in 0/3 seeds) -> contradicted. Fusion vs the image-only CNN: +22.80 pts (95% CI [+21.87, +23.72], better in 3/3 seeds) -> supported.",
+    "5. Text shortcut. 90% of in-domain test titles and 69% of external titles contain a class-revealing word. In-domain accuracy with those words masked: LogReg 0.995 -> 0.575; BiLSTM 0.992 -> 0.725. External: LogReg 0.884 -> 0.313; BiLSTM 0.806 -> 0.361; fusion 0.620 -> 0.395.",
+    "6. Confidence (fusion). In-domain ECE 0.015 raw -> 0.004 after in-domain temperature scaling. External ECE 0.115 raw -> 0.219 with the in-domain temperature -> 0.045 with a temperature fitted on the small external calibration slice. Error rate among predictions with confidence >= 0.9: in-domain 0.2% (T_in); external 12.7% raw / 22.5% T_in / 4.3% T_ext.",
+    "7. Image-branch shift. A minus A-geo on external macro-F1: +0.003 (per seed [-0.032, 0.019, 0.02]). inconclusive (the effect differs in size or sign across seeds).",
+    "8. Claims the data supports: fusion beats text-only on external data when class-revealing words are masked [supported].",
+    "   Claims the data does NOT establish (do not make them): fusion beats text-only on external data (normal titles) [contradicted]; the image branch adds accuracy inside the fusion model on external data [contradicted]."
+  ]
+}

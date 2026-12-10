@@ -1,0 +1,1812 @@
+[
+  {
+    "id": "e317d8737f9f",
+    "filename": "ds_topwear_e317d8737f9f.jpg",
+    "original_name": "Turtle Check Men Navy Blue Shirt.jpg",
+    "url": "/static/uploads/ds_topwear_e317d8737f9f.jpg",
+    "title": "Turtle Check Men Navy Blue Shirt",
+    "true_category": "Topwear",
+    "predicted_class": "Topwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Topwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      },
+      {
+        "category": "Footwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:20.636392+00:00"
+  },
+  {
+    "id": "589ff38b64f3",
+    "filename": "ds_bottomwear_589ff38b64f3.jpg",
+    "original_name": "Peter England Men Party Blue Jeans.jpg",
+    "url": "/static/uploads/ds_bottomwear_589ff38b64f3.jpg",
+    "title": "Peter England Men Party Blue Jeans",
+    "true_category": "Bottomwear",
+    "predicted_class": "Bottomwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:21.772513+00:00"
+  },
+  {
+    "id": "0afd1cbc20c8",
+    "filename": "ds_watches_0afd1cbc20c8.jpg",
+    "original_name": "Titan Women Silver Watch.jpg",
+    "url": "/static/uploads/ds_watches_0afd1cbc20c8.jpg",
+    "title": "Titan Women Silver Watch",
+    "true_category": "Watches",
+    "predicted_class": "Watches",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 99.99
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:22.382108+00:00"
+  },
+  {
+    "id": "68c8f3e570b3",
+    "filename": "ds_bottomwear_68c8f3e570b3.jpg",
+    "original_name": "Manchester United Men Solid Black Track Pants.jpg",
+    "url": "/static/uploads/ds_bottomwear_68c8f3e570b3.jpg",
+    "title": "Manchester United Men Solid Black Track Pants",
+    "true_category": "Bottomwear",
+    "predicted_class": "Bottomwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.0
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:23.667106+00:00"
+  },
+  {
+    "id": "ecbfd3105ebd",
+    "filename": "ds_topwear_ecbfd3105ebd.jpg",
+    "original_name": "Puma Men Grey T-shirt.jpg",
+    "url": "/static/uploads/ds_topwear_ecbfd3105ebd.jpg",
+    "title": "Puma Men Grey T-shirt",
+    "true_category": "Topwear",
+    "predicted_class": "Topwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Topwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Footwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:24.853218+00:00"
+  },
+  {
+    "id": "0c144a577201",
+    "filename": "ds_topwear_0c144a577201.jpg",
+    "original_name": "Inkfruit Mens Chain Reaction T-shirt.jpg",
+    "url": "/static/uploads/ds_topwear_0c144a577201.jpg",
+    "title": "Inkfruit Mens Chain Reaction T-shirt",
+    "true_category": "Topwear",
+    "predicted_class": "Topwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Topwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      },
+      {
+        "category": "Footwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:26.296841+00:00"
+  },
+  {
+    "id": "0fddc877b952",
+    "filename": "ds_topwear_0fddc877b952.jpg",
+    "original_name": "Fabindia Men Striped Green Shirt.jpg",
+    "url": "/static/uploads/ds_topwear_0fddc877b952.jpg",
+    "title": "Fabindia Men Striped Green Shirt",
+    "true_category": "Topwear",
+    "predicted_class": "Topwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Topwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:27.067378+00:00"
+  },
+  {
+    "id": "b0df551c7aca",
+    "filename": "ds_topwear_b0df551c7aca.jpg",
+    "original_name": "Jealous 21 Women Purple Shirt.jpg",
+    "url": "/static/uploads/ds_topwear_b0df551c7aca.jpg",
+    "title": "Jealous 21 Women Purple Shirt",
+    "true_category": "Topwear",
+    "predicted_class": "Topwear",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Topwear",
+        "confidence": 99.99
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.0
+      },
+      {
+        "category": "Footwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:27.941742+00:00"
+  },
+  {
+    "id": "cffe6f86b3ba",
+    "filename": "ds_watches_cffe6f86b3ba.jpg",
+    "original_name": "Skagen Men Black Watch.jpg",
+    "url": "/static/uploads/ds_watches_cffe6f86b3ba.jpg",
+    "title": "Skagen Men Black Watch",
+    "true_category": "Watches",
+    "predicted_class": "Watches",
+    "confidence": 99.98,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 99.98
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.01
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:31.534565+00:00"
+  },
+  {
+    "id": "89d6d011ce9c",
+    "filename": "ds_footwear_89d6d011ce9c.jpg",
+    "original_name": "Puma Men Future Cat Remix SF Black Casual Shoes.jpg",
+    "url": "/static/uploads/ds_footwear_89d6d011ce9c.jpg",
+    "title": "Puma Men Future Cat Remix SF Black Casual Shoes",
+    "true_category": "Footwear",
+    "predicted_class": "Footwear",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Footwear",
+        "confidence": 99.99
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.0
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:32.314782+00:00"
+  },
+  {
+    "id": "180c1699d3ca",
+    "filename": "ds_belts_180c1699d3ca.jpg",
+    "original_name": "Fossil Women Black Huarache Weave Belt.jpg",
+    "url": "/static/uploads/ds_belts_180c1699d3ca.jpg",
+    "title": "Fossil Women Black Huarache Weave Belt",
+    "true_category": "Belts",
+    "predicted_class": "Belts",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Belts",
+        "confidence": 100.0
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:32.974740+00:00"
+  },
+  {
+    "id": "f260cf5d140f",
+    "filename": "ds_footwear_f260cf5d140f.jpg",
+    "original_name": "Fila Men Cush Flex Black Slippers.jpg",
+    "url": "/static/uploads/ds_footwear_f260cf5d140f.jpg",
+    "title": "Fila Men Cush Flex Black Slippers",
+    "true_category": "Footwear",
+    "predicted_class": "Footwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Footwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:33.985604+00:00"
+  },
+  {
+    "id": "5a2ce91f2e66",
+    "filename": "ds_bags_5a2ce91f2e66.jpg",
+    "original_name": "Murcia Women Blue Handbag.jpg",
+    "url": "/static/uploads/ds_bags_5a2ce91f2e66.jpg",
+    "title": "Murcia Women Blue Handbag",
+    "true_category": "Bags",
+    "predicted_class": "Bags",
+    "confidence": 99.98,
+    "top3": [
+      {
+        "category": "Bags",
+        "confidence": 99.98
+      },
+      {
+        "category": "Footwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:36.214430+00:00"
+  },
+  {
+    "id": "6964eaac843c",
+    "filename": "ds_footwear_6964eaac843c.jpg",
+    "original_name": "Ben 10 Boys Navy Blue Slippers.jpg",
+    "url": "/static/uploads/ds_footwear_6964eaac843c.jpg",
+    "title": "Ben 10 Boys Navy Blue Slippers",
+    "true_category": "Footwear",
+    "predicted_class": "Footwear",
+    "confidence": 99.97,
+    "top3": [
+      {
+        "category": "Footwear",
+        "confidence": 99.97
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.01
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:37.988823+00:00"
+  },
+  {
+    "id": "73929617c0a0",
+    "filename": "ds_topwear_73929617c0a0.jpg",
+    "original_name": "Reid & Taylor Men Check Purple Shirts.jpg",
+    "url": "/static/uploads/ds_topwear_73929617c0a0.jpg",
+    "title": "Reid & Taylor Men Check Purple Shirts",
+    "true_category": "Topwear",
+    "predicted_class": "Topwear",
+    "confidence": 95.85,
+    "top3": [
+      {
+        "category": "Topwear",
+        "confidence": 95.85
+      },
+      {
+        "category": "Bags",
+        "confidence": 1.28
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 1.09
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:38.905110+00:00"
+  },
+  {
+    "id": "a69986f0a67e",
+    "filename": "ds_watches_a69986f0a67e.jpg",
+    "original_name": "Police Men Black Dial Watch PL12889JVSB.jpg",
+    "url": "/static/uploads/ds_watches_a69986f0a67e.jpg",
+    "title": "Police Men Black Dial Watch PL12889JVSB",
+    "true_category": "Watches",
+    "predicted_class": "Watches",
+    "confidence": 99.96,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 99.96
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.02
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:40.333635+00:00"
+  },
+  {
+    "id": "2ef5b18e1296",
+    "filename": "ds_bags_2ef5b18e1296.jpg",
+    "original_name": "Baggit Women Brown Handbag.jpg",
+    "url": "/static/uploads/ds_bags_2ef5b18e1296.jpg",
+    "title": "Baggit Women Brown Handbag",
+    "true_category": "Bags",
+    "predicted_class": "Bags",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Bags",
+        "confidence": 100.0
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:43.465352+00:00"
+  },
+  {
+    "id": "096da6257063",
+    "filename": "ds_watches_096da6257063.jpg",
+    "original_name": "CASIO G-Shock Men Black Digital Watch G-7710-1DR G223.jpg",
+    "url": "/static/uploads/ds_watches_096da6257063.jpg",
+    "title": "CASIO G-Shock Men Black Digital Watch G-7710-1DR G223",
+    "true_category": "Watches",
+    "predicted_class": "Watches",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 99.99
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:44.734325+00:00"
+  },
+  {
+    "id": "8d4a15d29502",
+    "filename": "ds_footwear_8d4a15d29502.jpg",
+    "original_name": "ADIDAS Men Spry M Black Sandals.jpg",
+    "url": "/static/uploads/ds_footwear_8d4a15d29502.jpg",
+    "title": "ADIDAS Men Spry M Black Sandals",
+    "true_category": "Footwear",
+    "predicted_class": "Footwear",
+    "confidence": 99.96,
+    "top3": [
+      {
+        "category": "Footwear",
+        "confidence": 99.96
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.01
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.01
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:45.740194+00:00"
+  },
+  {
+    "id": "b1e34e7a67b0",
+    "filename": "ds_footwear_b1e34e7a67b0.jpg",
+    "original_name": "Buckaroo Men Flores Black Formal Shoes.jpg",
+    "url": "/static/uploads/ds_footwear_b1e34e7a67b0.jpg",
+    "title": "Buckaroo Men Flores Black Formal Shoes",
+    "true_category": "Footwear",
+    "predicted_class": "Footwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Footwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.0
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:51.163504+00:00"
+  },
+  {
+    "id": "e450b56e7ca8",
+    "filename": "ds_jewellery_e450b56e7ca8.jpg",
+    "original_name": "Pitaraa Women Bronze Beaded Bracelet.jpg",
+    "url": "/static/uploads/ds_jewellery_e450b56e7ca8.jpg",
+    "title": "Pitaraa Women Bronze Beaded Bracelet",
+    "true_category": "Jewellery",
+    "predicted_class": "Jewellery",
+    "confidence": 99.98,
+    "top3": [
+      {
+        "category": "Jewellery",
+        "confidence": 99.98
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.01
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:51.912141+00:00"
+  },
+  {
+    "id": "1d589dc3a1e5",
+    "filename": "ds_bags_1d589dc3a1e5.jpg",
+    "original_name": "Murcia Women Casual Brown Handbag.jpg",
+    "url": "/static/uploads/ds_bags_1d589dc3a1e5.jpg",
+    "title": "Murcia Women Casual Brown Handbag",
+    "true_category": "Bags",
+    "predicted_class": "Bags",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Bags",
+        "confidence": 100.0
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:53.975263+00:00"
+  },
+  {
+    "id": "adb94e9cd2f8",
+    "filename": "ds_footwear_adb94e9cd2f8.jpg",
+    "original_name": "Gas Men Europa White Shoes.jpg",
+    "url": "/static/uploads/ds_footwear_adb94e9cd2f8.jpg",
+    "title": "Gas Men Europa White Shoes",
+    "true_category": "Footwear",
+    "predicted_class": "Footwear",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Footwear",
+        "confidence": 99.99
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.0
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:54.932591+00:00"
+  },
+  {
+    "id": "7ddf4b470e47",
+    "filename": "ds_bags_7ddf4b470e47.jpg",
+    "original_name": "Rocky S Women White Handbag.jpg",
+    "url": "/static/uploads/ds_bags_7ddf4b470e47.jpg",
+    "title": "Rocky S Women White Handbag",
+    "true_category": "Bags",
+    "predicted_class": "Bags",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Bags",
+        "confidence": 99.99
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:55.640232+00:00"
+  },
+  {
+    "id": "f56d4a240d4d",
+    "filename": "ds_bags_f56d4a240d4d.jpg",
+    "original_name": "Kiara Women Teal Handbag.jpg",
+    "url": "/static/uploads/ds_bags_f56d4a240d4d.jpg",
+    "title": "Kiara Women Teal Handbag",
+    "true_category": "Bags",
+    "predicted_class": "Bags",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Bags",
+        "confidence": 100.0
+      },
+      {
+        "category": "Footwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:56.710978+00:00"
+  },
+  {
+    "id": "ad2fa598be4e",
+    "filename": "ds_watches_ad2fa598be4e.jpg",
+    "original_name": "Fossil Women Copper Chronograph Watch CH2589.jpg",
+    "url": "/static/uploads/ds_watches_ad2fa598be4e.jpg",
+    "title": "Fossil Women Copper Chronograph Watch CH2589",
+    "true_category": "Watches",
+    "predicted_class": "Watches",
+    "confidence": 99.98,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 99.98
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:57.460845+00:00"
+  },
+  {
+    "id": "40a8a67a0a08",
+    "filename": "ds_belts_40a8a67a0a08.jpg",
+    "original_name": "Peter England Men Formal Black Belt.jpg",
+    "url": "/static/uploads/ds_belts_40a8a67a0a08.jpg",
+    "title": "Peter England Men Formal Black Belt",
+    "true_category": "Belts",
+    "predicted_class": "Belts",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Belts",
+        "confidence": 100.0
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:08:59.241668+00:00"
+  },
+  {
+    "id": "a5003a0aba4b",
+    "filename": "ds_watches_a5003a0aba4b.jpg",
+    "original_name": "Maxima Ssteele Men Off White Watch.jpg",
+    "url": "/static/uploads/ds_watches_a5003a0aba4b.jpg",
+    "title": "Maxima Ssteele Men Off White Watch",
+    "true_category": "Watches",
+    "predicted_class": "Watches",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 99.99
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:00.245365+00:00"
+  },
+  {
+    "id": "b7e92f86d43d",
+    "filename": "ds_bottomwear_b7e92f86d43d.jpg",
+    "original_name": "Puma Men Long Logo Black Bermuda.jpg",
+    "url": "/static/uploads/ds_bottomwear_b7e92f86d43d.jpg",
+    "title": "Puma Men Long Logo Black Bermuda",
+    "true_category": "Bottomwear",
+    "predicted_class": "Bottomwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:01.319767+00:00"
+  },
+  {
+    "id": "62c3b6f84bb3",
+    "filename": "ds_belts_62c3b6f84bb3.jpg",
+    "original_name": "Baggit Women Hood Dabang Black Belt.jpg",
+    "url": "/static/uploads/ds_belts_62c3b6f84bb3.jpg",
+    "title": "Baggit Women Hood Dabang Black Belt",
+    "true_category": "Belts",
+    "predicted_class": "Belts",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Belts",
+        "confidence": 99.99
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.0
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:02.020296+00:00"
+  },
+  {
+    "id": "88a597554ac6",
+    "filename": "ds_bags_88a597554ac6.jpg",
+    "original_name": "French Connection Women Beige Handbag.jpg",
+    "url": "/static/uploads/ds_bags_88a597554ac6.jpg",
+    "title": "French Connection Women Beige Handbag",
+    "true_category": "Bags",
+    "predicted_class": "Bags",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Bags",
+        "confidence": 100.0
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:03.740584+00:00"
+  },
+  {
+    "id": "b7a5b4d2aa3f",
+    "filename": "ds_bottomwear_b7a5b4d2aa3f.jpg",
+    "original_name": "Do U Speak Green Men Blue Shorts.jpg",
+    "url": "/static/uploads/ds_bottomwear_b7a5b4d2aa3f.jpg",
+    "title": "Do U Speak Green Men Blue Shorts",
+    "true_category": "Bottomwear",
+    "predicted_class": "Bottomwear",
+    "confidence": 97.8,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 97.8
+      },
+      {
+        "category": "Topwear",
+        "confidence": 1.93
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.14
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:05.174850+00:00"
+  },
+  {
+    "id": "ed645d9d17bb",
+    "filename": "ds_eyewear_ed645d9d17bb.jpg",
+    "original_name": "Image Men Sunglasses.jpg",
+    "url": "/static/uploads/ds_eyewear_ed645d9d17bb.jpg",
+    "title": "Image Men Sunglasses",
+    "true_category": "Eyewear",
+    "predicted_class": "Eyewear",
+    "confidence": 99.98,
+    "top3": [
+      {
+        "category": "Eyewear",
+        "confidence": 99.98
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.0
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:05.972884+00:00"
+  },
+  {
+    "id": "84f7b1bdde1d",
+    "filename": "ds_jewellery_84f7b1bdde1d.jpg",
+    "original_name": "Lucera Women Silver Pendant.jpg",
+    "url": "/static/uploads/ds_jewellery_84f7b1bdde1d.jpg",
+    "title": "Lucera Women Silver Pendant",
+    "true_category": "Jewellery",
+    "predicted_class": "Jewellery",
+    "confidence": 99.95,
+    "top3": [
+      {
+        "category": "Jewellery",
+        "confidence": 99.95
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.03
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:07.630064+00:00"
+  },
+  {
+    "id": "61984b889b58",
+    "filename": "ds_dress_61984b889b58.jpg",
+    "original_name": "Arrow Woman Women Blue Dress.jpg",
+    "url": "/static/uploads/ds_dress_61984b889b58.jpg",
+    "title": "Arrow Woman Women Blue Dress",
+    "true_category": "Dress",
+    "predicted_class": "Dress",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Dress",
+        "confidence": 99.99
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:08.291178+00:00"
+  },
+  {
+    "id": "721d65a362dd",
+    "filename": "ds_bottomwear_721d65a362dd.jpg",
+    "original_name": "Urban Yoga Women Blue Skirt With Leggings.jpg",
+    "url": "/static/uploads/ds_bottomwear_721d65a362dd.jpg",
+    "title": "Urban Yoga Women Blue Skirt With Leggings",
+    "true_category": "Bottomwear",
+    "predicted_class": "Bottomwear",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 99.99
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:09.663723+00:00"
+  },
+  {
+    "id": "fefc01e7e0e6",
+    "filename": "ds_bottomwear_fefc01e7e0e6.jpg",
+    "original_name": "Jealous 21 Women Black Jeans.jpg",
+    "url": "/static/uploads/ds_bottomwear_fefc01e7e0e6.jpg",
+    "title": "Jealous 21 Women Black Jeans",
+    "true_category": "Bottomwear",
+    "predicted_class": "Bottomwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:13.219333+00:00"
+  },
+  {
+    "id": "5dc09baf5c27",
+    "filename": "ds_jewellery_5dc09baf5c27.jpg",
+    "original_name": "Lucera Women Silver Ring.jpg",
+    "url": "/static/uploads/ds_jewellery_5dc09baf5c27.jpg",
+    "title": "Lucera Women Silver Ring",
+    "true_category": "Jewellery",
+    "predicted_class": "Jewellery",
+    "confidence": 99.98,
+    "top3": [
+      {
+        "category": "Jewellery",
+        "confidence": 99.98
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.01
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:14.062010+00:00"
+  },
+  {
+    "id": "cd09ddac54af",
+    "filename": "ds_eyewear_cd09ddac54af.jpg",
+    "original_name": "Ray-Ban Men Active Lifestyle Copper Sunglasses.jpg",
+    "url": "/static/uploads/ds_eyewear_cd09ddac54af.jpg",
+    "title": "Ray-Ban Men Active Lifestyle Copper Sunglasses",
+    "true_category": "Eyewear",
+    "predicted_class": "Eyewear",
+    "confidence": 99.97,
+    "top3": [
+      {
+        "category": "Eyewear",
+        "confidence": 99.97
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.01
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:14.727198+00:00"
+  },
+  {
+    "id": "47b8157bd036",
+    "filename": "ds_jewellery_47b8157bd036.jpg",
+    "original_name": "Revv Men Steel Bracelet.jpg",
+    "url": "/static/uploads/ds_jewellery_47b8157bd036.jpg",
+    "title": "Revv Men Steel Bracelet",
+    "true_category": "Jewellery",
+    "predicted_class": "Jewellery",
+    "confidence": 96.92,
+    "top3": [
+      {
+        "category": "Jewellery",
+        "confidence": 96.92
+      },
+      {
+        "category": "Footwear",
+        "confidence": 3.01
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.02
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:17.205639+00:00"
+  },
+  {
+    "id": "221f0738a652",
+    "filename": "ds_headwear_221f0738a652.jpg",
+    "original_name": "Manchester United Men Solid White Cap.jpg",
+    "url": "/static/uploads/ds_headwear_221f0738a652.jpg",
+    "title": "Manchester United Men Solid White Cap",
+    "true_category": "Headwear",
+    "predicted_class": "Headwear",
+    "confidence": 99.98,
+    "top3": [
+      {
+        "category": "Headwear",
+        "confidence": 99.98
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.01
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:18.095261+00:00"
+  },
+  {
+    "id": "79ac37dfde69",
+    "filename": "ds_eyewear_79ac37dfde69.jpg",
+    "original_name": "Louis Philippe Men Grey Sunglasses.jpg",
+    "url": "/static/uploads/ds_eyewear_79ac37dfde69.jpg",
+    "title": "Louis Philippe Men Grey Sunglasses",
+    "true_category": "Eyewear",
+    "predicted_class": "Eyewear",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Eyewear",
+        "confidence": 99.99
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:20.037794+00:00"
+  },
+  {
+    "id": "6f690910a840",
+    "filename": "ds_jewellery_6f690910a840.jpg",
+    "original_name": "Fabindia Women Anusuya Silver Earrings.jpg",
+    "url": "/static/uploads/ds_jewellery_6f690910a840.jpg",
+    "title": "Fabindia Women Anusuya Silver Earrings",
+    "true_category": "Jewellery",
+    "predicted_class": "Jewellery",
+    "confidence": 99.95,
+    "top3": [
+      {
+        "category": "Jewellery",
+        "confidence": 99.95
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.01
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.01
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:21.155130+00:00"
+  },
+  {
+    "id": "3ba212677c18",
+    "filename": "ds_belts_3ba212677c18.jpg",
+    "original_name": "Peter England Men Casual Tan Belt.jpg",
+    "url": "/static/uploads/ds_belts_3ba212677c18.jpg",
+    "title": "Peter England Men Casual Tan Belt",
+    "true_category": "Belts",
+    "predicted_class": "Belts",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Belts",
+        "confidence": 99.99
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:21.788501+00:00"
+  },
+  {
+    "id": "35193358b088",
+    "filename": "ds_belts_35193358b088.jpg",
+    "original_name": "Lino Perros Women Weaved  Grey Belt.jpg",
+    "url": "/static/uploads/ds_belts_35193358b088.jpg",
+    "title": "Lino Perros Women Weaved  Grey Belt",
+    "true_category": "Belts",
+    "predicted_class": "Belts",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Belts",
+        "confidence": 99.99
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.0
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:22.380832+00:00"
+  },
+  {
+    "id": "d33ee3026e4b",
+    "filename": "ds_jewellery_d33ee3026e4b.jpg",
+    "original_name": "Estelle Women Earrings & Pendant Set.jpg",
+    "url": "/static/uploads/ds_jewellery_d33ee3026e4b.jpg",
+    "title": "Estelle Women Earrings & Pendant Set",
+    "true_category": "Jewellery",
+    "predicted_class": "Jewellery",
+    "confidence": 99.51,
+    "top3": [
+      {
+        "category": "Jewellery",
+        "confidence": 99.51
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.22
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.17
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:24.774504+00:00"
+  },
+  {
+    "id": "e1a0973420ad",
+    "filename": "ds_eyewear_e1a0973420ad.jpg",
+    "original_name": "Pal Zileri Men Casual Gold Frame Sunglasses.jpg",
+    "url": "/static/uploads/ds_eyewear_e1a0973420ad.jpg",
+    "title": "Pal Zileri Men Casual Gold Frame Sunglasses",
+    "true_category": "Eyewear",
+    "predicted_class": "Eyewear",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Eyewear",
+        "confidence": 99.99
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:25.978998+00:00"
+  },
+  {
+    "id": "89acf02b1bfc",
+    "filename": "ds_headwear_89acf02b1bfc.jpg",
+    "original_name": "Puma Unisex White Cap.jpg",
+    "url": "/static/uploads/ds_headwear_89acf02b1bfc.jpg",
+    "title": "Puma Unisex White Cap",
+    "true_category": "Headwear",
+    "predicted_class": "Headwear",
+    "confidence": 99.9,
+    "top3": [
+      {
+        "category": "Headwear",
+        "confidence": 99.9
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.05
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.04
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:26.972518+00:00"
+  },
+  {
+    "id": "8b93a5191de3",
+    "filename": "ds_belts_8b93a5191de3.jpg",
+    "original_name": "Lino Perros Men Black Leather Belt.jpg",
+    "url": "/static/uploads/ds_belts_8b93a5191de3.jpg",
+    "title": "Lino Perros Men Black Leather Belt",
+    "true_category": "Belts",
+    "predicted_class": "Belts",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Belts",
+        "confidence": 100.0
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.0
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:27.634275+00:00"
+  },
+  {
+    "id": "784c02eeb098",
+    "filename": "ds_headwear_784c02eeb098.jpg",
+    "original_name": "ADIDAS Unisex Blue Cap.jpg",
+    "url": "/static/uploads/ds_headwear_784c02eeb098.jpg",
+    "title": "ADIDAS Unisex Blue Cap",
+    "true_category": "Headwear",
+    "predicted_class": "Headwear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Headwear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:29.800202+00:00"
+  },
+  {
+    "id": "c90bc2cf3dde",
+    "filename": "ds_dress_c90bc2cf3dde.jpg",
+    "original_name": "Gini and Jony Girl's Vanya White Polka Dot Kidswear.jpg",
+    "url": "/static/uploads/ds_dress_c90bc2cf3dde.jpg",
+    "title": "Gini and Jony Girl's Vanya White Polka Dot Kidswear",
+    "true_category": "Dress",
+    "predicted_class": "Dress",
+    "confidence": 78.2,
+    "top3": [
+      {
+        "category": "Dress",
+        "confidence": 78.2
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 11.44
+      },
+      {
+        "category": "Belts",
+        "confidence": 7.44
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:34.937922+00:00"
+  },
+  {
+    "id": "20a959135371",
+    "filename": "ds_eyewear_20a959135371.jpg",
+    "original_name": "Van Heusen Unisex Brown Sunglasses.jpg",
+    "url": "/static/uploads/ds_eyewear_20a959135371.jpg",
+    "title": "Van Heusen Unisex Brown Sunglasses",
+    "true_category": "Eyewear",
+    "predicted_class": "Eyewear",
+    "confidence": 100.0,
+    "top3": [
+      {
+        "category": "Eyewear",
+        "confidence": 100.0
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.0
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:35.566695+00:00"
+  },
+  {
+    "id": "b0f0dec79d59",
+    "filename": "ds_eyewear_b0f0dec79d59.jpg",
+    "original_name": "Ray-Ban Men Active Lifestyle Black Sunglasses.jpg",
+    "url": "/static/uploads/ds_eyewear_b0f0dec79d59.jpg",
+    "title": "Ray-Ban Men Active Lifestyle Black Sunglasses",
+    "true_category": "Eyewear",
+    "predicted_class": "Eyewear",
+    "confidence": 99.9,
+    "top3": [
+      {
+        "category": "Eyewear",
+        "confidence": 99.9
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.03
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.02
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:36.187446+00:00"
+  },
+  {
+    "id": "94c35ebe1d34",
+    "filename": "ds_headwear_94c35ebe1d34.jpg",
+    "original_name": "ADIDAS Men Delhi Daredevil Blue Cap.jpg",
+    "url": "/static/uploads/ds_headwear_94c35ebe1d34.jpg",
+    "title": "ADIDAS Men Delhi Daredevil Blue Cap",
+    "true_category": "Headwear",
+    "predicted_class": "Headwear",
+    "confidence": 99.9,
+    "top3": [
+      {
+        "category": "Headwear",
+        "confidence": 99.9
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.03
+      },
+      {
+        "category": "Eyewear",
+        "confidence": 0.02
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:38.283783+00:00"
+  },
+  {
+    "id": "1f4e291dd2d3",
+    "filename": "ds_headwear_1f4e291dd2d3.jpg",
+    "original_name": "Puma Men Ferrari Lifestyle Red Cap.jpg",
+    "url": "/static/uploads/ds_headwear_1f4e291dd2d3.jpg",
+    "title": "Puma Men Ferrari Lifestyle Red Cap",
+    "true_category": "Headwear",
+    "predicted_class": "Headwear",
+    "confidence": 99.96,
+    "top3": [
+      {
+        "category": "Headwear",
+        "confidence": 99.96
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.01
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.01
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:40.887862+00:00"
+  },
+  {
+    "id": "8eecc204f5c1",
+    "filename": "ds_dress_8eecc204f5c1.jpg",
+    "original_name": "Gini and Jony Girls Black Dress.jpg",
+    "url": "/static/uploads/ds_dress_8eecc204f5c1.jpg",
+    "title": "Gini and Jony Girls Black Dress",
+    "true_category": "Dress",
+    "predicted_class": "Dress",
+    "confidence": 99.94,
+    "top3": [
+      {
+        "category": "Dress",
+        "confidence": 99.94
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.02
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.02
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:42.160438+00:00"
+  },
+  {
+    "id": "1d7d7c1f3429",
+    "filename": "ds_headwear_1d7d7c1f3429.jpg",
+    "original_name": "ADIDAS Unisex Blue Cap.jpg",
+    "url": "/static/uploads/ds_headwear_1d7d7c1f3429.jpg",
+    "title": "ADIDAS Unisex Blue Cap",
+    "true_category": "Headwear",
+    "predicted_class": "Headwear",
+    "confidence": 99.98,
+    "top3": [
+      {
+        "category": "Headwear",
+        "confidence": 99.98
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.0
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:42.793248+00:00"
+  },
+  {
+    "id": "1b69345ac594",
+    "filename": "ds_dress_1b69345ac594.jpg",
+    "original_name": "United Colors of Benetton Women Solid Grey Dresses.jpg",
+    "url": "/static/uploads/ds_dress_1b69345ac594.jpg",
+    "title": "United Colors of Benetton Women Solid Grey Dresses",
+    "true_category": "Dress",
+    "predicted_class": "Dress",
+    "confidence": 99.85,
+    "top3": [
+      {
+        "category": "Dress",
+        "confidence": 99.85
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.09
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.03
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:43.436058+00:00"
+  },
+  {
+    "id": "4bc8e4c3ae56",
+    "filename": "ds_dress_4bc8e4c3ae56.jpg",
+    "original_name": "Forever New Women's Top Black Dress.jpg",
+    "url": "/static/uploads/ds_dress_4bc8e4c3ae56.jpg",
+    "title": "Forever New Women's Top Black Dress",
+    "true_category": "Dress",
+    "predicted_class": "Dress",
+    "confidence": 99.66,
+    "top3": [
+      {
+        "category": "Dress",
+        "confidence": 99.66
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.17
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.15
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:47.525472+00:00"
+  },
+  {
+    "id": "cddbe0a8145f",
+    "filename": "ds_dress_cddbe0a8145f.jpg",
+    "original_name": "109F Blue A-Line Dress.jpg",
+    "url": "/static/uploads/ds_dress_cddbe0a8145f.jpg",
+    "title": "109F Blue A-Line Dress",
+    "true_category": "Dress",
+    "predicted_class": "Dress",
+    "confidence": 99.99,
+    "top3": [
+      {
+        "category": "Dress",
+        "confidence": 99.99
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 0.01
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.0
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-09T18:09:50.287595+00:00"
+  },
+  {
+    "id": "d2e5932de4a6",
+    "filename": "d2e5932de4a6.jpg",
+    "original_name": "images.jpg",
+    "url": "/static/uploads/d2e5932de4a6.jpg",
+    "title": "",
+    "predicted_class": "Topwear",
+    "confidence": 99.56,
+    "top3": [
+      {
+        "category": "Topwear",
+        "confidence": 99.56
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.14
+      },
+      {
+        "category": "Bags",
+        "confidence": 0.13
+      }
+    ],
+    "model_used": "Model A (Image CNN)",
+    "created_at": "2026-12-09T18:12:35.710483+00:00"
+  },
+  {
+    "id": "cd33bcbd738e",
+    "filename": "cd33bcbd738e.jpg",
+    "original_name": "images.jpg",
+    "url": "/static/uploads/cd33bcbd738e.jpg",
+    "title": "",
+    "predicted_class": "Watches",
+    "confidence": 77.99,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 77.99
+      },
+      {
+        "category": "Topwear",
+        "confidence": 6.56
+      },
+      {
+        "category": "Bags",
+        "confidence": 5.91
+      }
+    ],
+    "model_used": "Model A (Image CNN)",
+    "created_at": "2026-12-09T19:14:52.871728+00:00"
+  },
+  {
+    "id": "af2b8aa060c5",
+    "filename": "af2b8aa060c5.jpg",
+    "original_name": "images.jpg",
+    "url": "/static/uploads/af2b8aa060c5.jpg",
+    "title": "",
+    "predicted_class": "Watches",
+    "confidence": 77.99,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 77.99
+      },
+      {
+        "category": "Topwear",
+        "confidence": 6.56
+      },
+      {
+        "category": "Bags",
+        "confidence": 5.91
+      }
+    ],
+    "model_used": "Model A (Image CNN)",
+    "created_at": "2026-12-09T19:15:45.593838+00:00"
+  },
+  {
+    "id": "edeff798e811",
+    "filename": "edeff798e811.jpeg",
+    "original_name": "WhatsApp Image 2026-11-13 at 5.30.24 PM.jpeg",
+    "url": "/static/uploads/edeff798e811.jpeg",
+    "title": "",
+    "predicted_class": "Watches",
+    "confidence": 86.01,
+    "top3": [
+      {
+        "category": "Watches",
+        "confidence": 86.01
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 7.67
+      },
+      {
+        "category": "Bottomwear",
+        "confidence": 5.81
+      }
+    ],
+    "model_used": "Model A (Image CNN)",
+    "created_at": "2026-12-09T19:17:50.386431+00:00"
+  },
+  {
+    "id": "8dac645c288a",
+    "filename": "8dac645c288a.jpg",
+    "original_name": "ds_eyewear_cd09ddac54af.jpg",
+    "url": "/static/uploads/8dac645c288a.jpg",
+    "title": "",
+    "predicted_class": "Eyewear",
+    "confidence": 99.76,
+    "top3": [
+      {
+        "category": "Eyewear",
+        "confidence": 99.76
+      },
+      {
+        "category": "Belts",
+        "confidence": 0.04
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.03
+      }
+    ],
+    "model_used": "Model A (Image CNN)",
+    "created_at": "2026-12-10T05:40:36.179787+00:00"
+  },
+  {
+    "id": "9be48bd2e86a",
+    "filename": "9be48bd2e86a.jpg",
+    "original_name": "1_Nike_Unisex_Brasilia_5_Me_Black_Backpacks.jpg",
+    "url": "/static/uploads/9be48bd2e86a.jpg",
+    "title": "ds_eyewear_cd09ddac54af",
+    "predicted_class": "Bags",
+    "confidence": 94.88,
+    "top3": [
+      {
+        "category": "Bags",
+        "confidence": 94.88
+      },
+      {
+        "category": "Headwear",
+        "confidence": 2.26
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 1.98
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-10T05:51:55.695438+00:00"
+  },
+  {
+    "id": "0ae7e8dcd087",
+    "filename": "0ae7e8dcd087.jpg",
+    "original_name": "2_Gini_and_Jony_Boys_Comics_Blue_Jeans.jpg",
+    "url": "/static/uploads/0ae7e8dcd087.jpg",
+    "title": "ds_eyewear_cd09ddac54af",
+    "predicted_class": "Bottomwear",
+    "confidence": 99.91,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 99.91
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.03
+      },
+      {
+        "category": "Headwear",
+        "confidence": 0.01
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-10T05:52:11.072694+00:00"
+  },
+  {
+    "id": "384f9811945c",
+    "filename": "384f9811945c.jpg",
+    "original_name": "3_Spykar_Women_Liana_Blue_Jeans.jpg",
+    "url": "/static/uploads/384f9811945c.jpg",
+    "title": "ds_eyewear_cd09ddac54af",
+    "predicted_class": "Bottomwear",
+    "confidence": 99.57,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 99.57
+      },
+      {
+        "category": "Watches",
+        "confidence": 0.12
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.08
+      }
+    ],
+    "model_used": "Model C (Multimodal Fusion)",
+    "created_at": "2026-12-10T06:05:59.800458+00:00"
+  },
+  {
+    "id": "931b83d99b9c",
+    "filename": "931b83d99b9c.jpg",
+    "original_name": "2_Kiara_Women_Leatherette_Light_Green_Handbag.jpg",
+    "url": "/static/uploads/931b83d99b9c.jpg",
+    "title": "",
+    "predicted_class": "Bags",
+    "confidence": 99.96,
+    "top3": [
+      {
+        "category": "Bags",
+        "confidence": 99.96
+      },
+      {
+        "category": "Jewellery",
+        "confidence": 0.02
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.01
+      }
+    ],
+    "model_used": "Model A (Image CNN)",
+    "created_at": "2026-12-10T06:59:41.605992+00:00"
+  },
+  {
+    "id": "b0b24ad49c15",
+    "filename": "b0b24ad49c15.jpg",
+    "original_name": "2_Gini_and_Jony_Boys_Comics_Blue_Jeans.jpg",
+    "url": "/static/uploads/b0b24ad49c15.jpg",
+    "title": "",
+    "predicted_class": "Bottomwear",
+    "confidence": 99.6,
+    "top3": [
+      {
+        "category": "Bottomwear",
+        "confidence": 99.6
+      },
+      {
+        "category": "Topwear",
+        "confidence": 0.19
+      },
+      {
+        "category": "Dress",
+        "confidence": 0.1
+      }
+    ],
+    "model_used": "Model A (Image CNN)",
+    "created_at": "2026-12-10T07:01:06.534141+00:00"
+  }
+]

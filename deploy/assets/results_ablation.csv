@@ -1,0 +1,10 @@
+label,In-domain acc,External acc,External macro-F1
+A: Image CNN,0.9605 ± 0.0121,0.3920 ± 0.0178,0.3249 ± 0.0224
+B: Text BiLSTM,0.9919 ± 0.0016,0.8061 ± 0.0163,0.8067 ± 0.0169
+"B: Text BiLSTM, cue words masked",0.7250 ± 0.0228,0.3608 ± 0.0140,0.3537 ± 0.0103
+C: Fusion (image+text),0.9934 ± 0.0009,0.6200 ± 0.0467,0.6114 ± 0.0416
+"C: Fusion, text hidden (image only)",0.8899 ± 0.0187,0.2957 ± 0.0330,0.2208 ± 0.0353
+"C: Fusion, image hidden (text only)",0.9907 ± 0.0011,0.7787 ± 0.0038,0.7784 ± 0.0067
+"C: Fusion, cue words masked",0.9550 ± 0.0092,0.3948 ± 0.0365,0.3439 ± 0.0363
+TF-IDF + LogReg (text),0.9947 ± 0.0019,0.8840 ± 0.0032,0.8924 ± 0.0028
+"TF-IDF + LogReg, cue words masked",0.5749 ± 0.0173,0.3133 ± 0.0061,0.2454 ± 0.0056

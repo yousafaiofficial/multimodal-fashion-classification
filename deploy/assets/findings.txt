@@ -1,0 +1,17 @@
+1. Fit quality. 12/12 training runs pass all automatic checks (best epoch below the cap, clean train accuracy >= 0.90, train-validation accuracy gap <= 5 pts).
+
+2. Domain shift (accuracy, in-domain -> external, mean over seeds): image 0.961 -> 0.392 (-56.9 pts); text 0.992 -> 0.806 (-18.6 pts); fusion 0.993 -> 0.620 (-37.3 pts). Majority-class floor on external data: 0.106; TF-IDF+LogReg: 0.884.
+
+3. Fusion vs text-only on external data. Normal titles: -18.61 pts (95% CI [-19.50, -17.72], better in 0/3 seeds) -> contradicted. Class-revealing words masked: +3.40 pts (95% CI [+2.38, +4.46], better in 3/3 seeds) -> supported.
+
+4. Image contribution. Fusion minus its own text-only mode: -15.87 pts (95% CI [-16.72, -15.02], better in 0/3 seeds) -> contradicted. Fusion vs the image-only CNN: +22.80 pts (95% CI [+21.87, +23.72], better in 3/3 seeds) -> supported.
+
+5. Text shortcut. 90% of in-domain test titles and 69% of external titles contain a class-revealing word. In-domain accuracy with those words masked: LogReg 0.995 -> 0.575; BiLSTM 0.992 -> 0.725. External: LogReg 0.884 -> 0.313; BiLSTM 0.806 -> 0.361; fusion 0.620 -> 0.395.
+
+6. Confidence (fusion). In-domain ECE 0.015 raw -> 0.004 after in-domain temperature scaling. External ECE 0.115 raw -> 0.219 with the in-domain temperature -> 0.045 with a temperature fitted on the small external calibration slice. Error rate among predictions with confidence >= 0.9: in-domain 0.2% (T_in); external 12.7% raw / 22.5% T_in / 4.3% T_ext.
+
+7. Image-branch shift. A minus A-geo on external macro-F1: +0.003 (per seed [-0.032, 0.019, 0.02]). inconclusive (the effect differs in size or sign across seeds).
+
+8. Claims the data supports: fusion beats text-only on external data when class-revealing words are masked [supported].
+
+   Claims the data does NOT establish (do not make them): fusion beats text-only on external data (normal titles) [contradicted]; the image branch adds accuracy inside the fusion model on external data [contradicted].

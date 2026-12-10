@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fashion Visual Match Gallery</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-logo">FV</div>
+        <div>
+          <h1>Fashion Visual Match Gallery</h1>
+          <p class="subtitle">128-d CNN Embeddings &bull; Temperature-Calibrated Classification &bull; Multimodal Fusion</p>
+        </div>
+      </div>
+      <div class="status-group">
+        <span class="badge badge-model">Model A + Model C Ready</span>
+        <span class="badge badge-count" id="galleryCountBadge">0 items in gallery</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Action Panels -->
+    <section class="action-grid">
+      <!-- Query & Visual Match Panel -->
+      <div class="card panel">
+        <div class="panel-header">
+          <h2>1. Find Visual Matches</h2>
+          <span class="hint">Upload any image to search the gallery</span>
+        </div>
+        <form id="matchForm" class="upload-form">
+          <label class="dropzone" id="queryDropzone">
+            <input type="file" id="queryInput" name="image" accept="image/*" hidden />
+            <div class="dropzone-content" id="queryPreviewWrap">
+              <div class="drop-icon">&#128269;</div>
+              <p><strong>Click or drag a query image here</strong></p>
+              <span>PNG, JPG, WEBP, GIF</span>
+            </div>
+          </label>
+
+          <div class="form-row">
+            <input
+              type="text"
+              id="queryTitle"
+              name="title"
+              class="text-input"
+              placeholder="Optional product title (enables Model C Fusion)..."
+            />
+          </div>
+
+          <div class="form-footer">
+            <label class="checkbox-label">
+              <input type="checkbox" id="saveToGallery" checked />
+              <span>Also add query image to gallery</span>
+            </label>
+            <button type="submit" class="btn btn-primary" id="matchBtn">
+              Find Visual Matches
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Batch Add to Gallery Panel -->
+      <div class="card panel">
+        <div class="panel-header">
+          <h2>2. Add Random Images to Gallery</h2>
+          <span class="hint">Select 1 or many images to index</span>
+        </div>
+        <div class="upload-form">
+          <label class="dropzone" id="galleryDropzone">
+            <input type="file" id="galleryInput" multiple accept="image/*" hidden />
+            <div class="dropzone-content">
+              <div class="drop-icon">&#43;</div>
+              <p><strong>Click or drag multiple images here</strong></p>
+              <span>Each image is classified &amp; indexed automatically</span>
+            </div>
+          </label>
+          <div class="form-footer">
+            <span class="status-text" id="uploadStatus">Ready for uploads</span>
+            <button type="button" class="btn btn-secondary" id="clearGalleryBtn">
+              Clear Gallery
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Match Results -->
+    <section class="card results-section hidden" id="resultsSection">
+      <div class="section-header">
+        <h2>Visual Match Results</h2>
+        <button type="button" class="btn btn-ghost" id="closeResultsBtn">Hide Results</button>
+      </div>
+
+      <div class="results-layout">
+        <div class="query-card" id="queryResultCard"></div>
+        <div class="matches-wrap">
+          <h3 id="matchesHeading">Closest Visual Matches</h3>
+          <div class="matches-grid" id="matchesGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="card gallery-section">
+      <div class="section-header">
+        <h2>Indexed Gallery</h2>
+        <div class="filter-pills" id="categoryFilters">
+          <button class="pill active" data-category="All">All</button>
+          {% for cls in classes %}
+          <button class="pill" data-category="{{ cls }}">{{ cls }}</button>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="empty-state" id="emptyGallery">
+          <p>Your gallery is empty.</p>
+          <span>Add random fashion images above, then upload any query image to see visual matches!</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast hidden" id="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
